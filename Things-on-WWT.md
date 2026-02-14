@@ -1,0 +1,1 @@
+These will just be running notes on useful patterns when working with the WorldWideTelescope Web Engine (mostly in Vue)
